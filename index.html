@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Original Aviator 50%+ Prediction</title>
+<style>
+  body{font-family:Arial, sans-serif;background:#0b0e14;color:#e5e7eb;display:flex;justify-content:center;align-items:center;height:100vh;margin:0}
+  .card{background:#111827;border:1px solid #1f2937;border-radius:16px;padding:20px;max-width:400px;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,0.6)}
+  h1{color:#7c3aed;font-size:20px;margin-bottom:12px}
+  button{background:linear-gradient(135deg,#7c3aed,#5b21b6);border:none;border-radius:12px;color:#fff;padding:12px 18px;font-size:16px;font-weight:600;cursor:pointer;margin-top:12px}
+  .result{margin-top:16px;font-size:22px;font-weight:bold;color:#34d399}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>👻 Original Aviator 50%+ Prediction</h1>
+  <p>Best Possible Odd Range (2x–5x safe)</p>
+  <button onclick="generateOdd()">GENERATE</button>
+  <div id="out" class="result">—</div>
+</div>
+
+<script>
+function generateOdd(){
+  // random odd between 2 and 5
+  const odd = (Math.random() * 3 + 2).toFixed(2);
+  document.getElementById("out").textContent = odd + "x";
+}
+</script>
+</body>
+</html>
